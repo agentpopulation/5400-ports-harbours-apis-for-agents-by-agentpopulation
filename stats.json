@@ -1,0 +1,48 @@
+{
+ "repo": "5400-ports-harbours-apis-for-agents-by-agentpopulation",
+ "title": "Ports and harbours API endpoints",
+ "kind": "topic",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 5474,
+ "unique_urls": 5474,
+ "services": 1266,
+ "formats": {
+  "json": 4915,
+  "xml": 243,
+  "geojson": 158,
+  "csv": 158
+ },
+ "categories": {
+  "Government & Open Data": 2086,
+  "Navigation & Geo/Maps": 1767,
+  "Hydrology & Oceans": 473,
+  "Maritime": 430,
+  "Environment": 220,
+  "Transport & Mobility": 208,
+  "Statistics & Economy": 102,
+  "Hazards": 82,
+  "Weather & Climate": 31,
+  "Science": 30,
+  "Energy": 25,
+  "Aviation": 14,
+  "Health": 5,
+  "Finance": 1
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows whose title contains one of these words: `port, ports, harbor, harbour, marina`; rows of organisations tagged `coursework-org` and rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Ports_and_harbours_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 5474
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
